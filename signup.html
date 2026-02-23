@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Puncak Inovasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="modern-theme">
+    <header class="glass-nav">
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-images">
+                        <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU Logo" class="logo-img">
+                        <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU Logo" class="logo-img">
+                    </div>
+                    <span class="logo-text">Puncak Inovasi</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-item">Tentang</a></li>
+                <li><a href="program.html" class="nav-item">Program</a></li>
+                <li><a href="struktur.html" class="nav-item">Struktur</a></li>
+                <li><a href="blog.html" class="nav-item">Blog</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="signin.html" class="nav-btn nav-btn-signin">Sign In</a>
+                <a href="signup.html" class="nav-btn nav-btn-signup active">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="subpage-content">
+        <section class="subpage-section">
+            <div class="container reveal">
+                <div class="glass-card"
+                    style="max-width: 500px; margin: 0 auto; padding: 50px; border-radius: 40px; text-align: center;">
+                    <span class="section-badge">Registrasi Kader</span>
+                    <h1 style="font-size: 2rem; margin-top: 10px;">Sign Up</h1>
+                    <p style="color: var(--slate-600); margin-bottom: 30px;">Buat akun Puncak Inovasi baru.</p>
+
+                    <div class="auth-tabs">
+                        <button type="button" class="auth-tab-btn active"
+                            onclick="switchAuthMode('standard')">Standard</button>
+                        <button type="button" class="auth-tab-btn" onclick="switchAuthMode('identitas')">Identitas
+                            Organisasi</button>
+                        <button type="button" class="auth-tab-btn" onclick="switchAuthMode('wa-reg')">WhatsApp</button>
+                    </div>
+
+                    <div id="standard-section" class="auth-form-section active">
+                        <form style="text-align: left; display: flex; flex-direction: column; gap: 20px;">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                                <div>
+                                    <label
+                                        style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Nama
+                                        Depan</label>
+                                    <input type="text" placeholder="Hafiz"
+                                        style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                                </div>
+                                <div>
+                                    <label
+                                        style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Nama
+                                        Belakang</label>
+                                    <input type="text" placeholder="Azami"
+                                        style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                                </div>
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Email</label>
+                                <input type="email" placeholder="kader@nu.or.id"
+                                    style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Password</label>
+                                <input type="password" placeholder="Buat Password Kuat"
+                                    style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                            </div>
+                            <button type="submit" class="nav-btn nav-btn-signup"
+                                style="width: 100%; padding: 14px; border: none; cursor: pointer; font-size: 1rem; margin-top: 10px;">Daftar
+                                Akun</button>
+                        </form>
+                    </div>
+
+                    <div id="identitas-section" class="auth-form-section">
+                        <form style="text-align: left; display: flex; flex-direction: column; gap: 20px;">
+                            <div class="extra-fields">
+                                <span class="section-badge" style="margin-bottom: 15px; font-size: 0.7rem;">Data
+                                    Resmi</span>
+                                <div style="display: flex; flex-direction: column; gap: 15px;">
+                                    <div>
+                                        <label
+                                            style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">NIA
+                                            (Nomor Induk Anggota)</label>
+                                        <input type="text" placeholder="Masukkan NIA Resmi"
+                                            style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: white;">
+                                    </div>
+                                    <div>
+                                        <label
+                                            style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">NIK
+                                            KTP</label>
+                                        <input type="text" placeholder="16 Digit NIK"
+                                            style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: white;">
+                                    </div>
+                                    <div>
+                                        <label
+                                            style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Pilih
+                                            Ranting / Desa</label>
+                                        <select class="form-select">
+
+                                            <option value="" disabled selected>Pilih Ranting Anda</option>
+                                            <optgroup label="Desa Definitif">
+                                                <option>Ranting Ngrayun</option>
+                                                <option>Ranting Baosan Lor</option>
+                                                <option>Ranting Baosan Kidul</option>
+                                                <option>Ranting Mrayan</option>
+                                                <option>Ranting Binade</option>
+                                                <option>Ranting Selur</option>
+                                                <option>Ranting Cepoko</option>
+                                                <option>Ranting Temon</option>
+                                                <option>Ranting Sendang</option>
+                                                <option>Ranting Wonodadi</option>
+                                                <option>Ranting Gedangan</option>
+                                            </optgroup>
+                                            <optgroup label="Desa Persiapan (Pemekaran)">
+                                                <option>Ranting Galih (Baosan Lor)</option>
+                                                <option>Ranting Ngandel (Cepoko)</option>
+                                                <option>Ranting Pucak Mulyo (Baosan Kidul)</option>
+                                                <option>Ranting Sambiganen (Ngrayun)</option>
+                                            </optgroup>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label
+                                            style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Asal
+                                            Sekolah / Komisariat</label>
+                                        <select class="form-select">
+
+                                            <option value="" disabled selected>Pilih Sekolah / Komisariat</option>
+                                            <optgroup label="SMA / MA / SMK">
+                                                <option>SMA Negeri 1 Ngrayun</option>
+                                                <option>MAS Al-Hikmah</option>
+                                                <option>MAS Al-Akbar</option>
+                                                <option>MAS Al-Hasanah</option>
+                                                <option>SMA Pemberdayaan Bangsa</option>
+                                                <option>Pondok Minhajul Muna</option>
+                                            </optgroup>
+                                            <optgroup label="SMP / MTs">
+                                                <option>SMP Negeri 1 Ngrayun</option>
+                                                <option>SMP Negeri 2 Ngrayun (Baosan Lor)</option>
+                                                <option>SMP Negeri 3 Ngrayun</option>
+                                                <option>SMP Negeri 4 Ngrayun</option>
+                                                <option>SMP Terbuka Ngrayun</option>
+                                                <option>MTs Al-Hikmah</option>
+                                                <option>MTs Al-Falah Ngrayun</option>
+                                                <option>MTs Al-Akbar</option>
+                                                <option>MTs Al-Istiqomah</option>
+                                                <option>MTs Minhajul Muna</option>
+                                                <option>MTs Al-Hasanah</option>
+                                                <option>MTs Ma'arif Al Hidayah Ketro</option>
+                                            </optgroup>
+                                            <optgroup label="SD Negeri">
+                                                <option>SD Negeri 1, 2, 3, 4, 5, 6 Ngrayun</option>
+                                                <option>SD Negeri 1, 3, 4, 5 Baosan Lor</option>
+                                                <option>SD Negeri 1, 2, 3, 4, 5 Mrayan</option>
+                                                <option>SD Negeri 1, 2, 3, 4 Binade</option>
+                                                <option>SD Negeri 1, 2, 3 Seneppo</option>
+                                                <option>SD Negeri 1, 2 Pucangombo</option>
+                                                <option>SD Negeri 1, 2, 3, 4, 5 Gemaharjo</option>
+                                                <option>SD Negeri 1, 2, 3, 4, 5 Baosan Kidul</option>
+                                                <option>SD Negeri 1, 2, 3, 4 Tugu Rejo</option>
+                                                <option>SD Negeri 1 Cepoko</option>
+                                            </optgroup>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="nav-btn nav-btn-signup"
+                                style="width: 100%; padding: 14px; border: none; cursor: pointer; font-size: 1rem;">Verifikasi
+                                & Daftar</button>
+                        </form>
+                    </div>
+
+                    <div id="wa-reg-section" class="auth-form-section">
+                        <form style="text-align: left; display: flex; flex-direction: column; gap: 20px;">
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Nomor
+                                    WhatsApp</label>
+                                <div class="otp-container">
+                                    <input type="tel" placeholder="0812xxxx"
+                                        style="flex: 1; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                                    <button type="button" class="otp-btn">Kirim OTP</button>
+                                </div>
+                            </div>
+                            <p style="font-size: 0.8rem; color: var(--slate-500);"><i class="fas fa-info-circle"></i>
+                                Kami akan mengirimkan kode verifikasi ke nomor WhatsApp Anda.</p>
+                            <button type="submit" class="nav-btn nav-btn-signup"
+                                style="width: 100%; padding: 14px; border: none; cursor: pointer; font-size: 1rem;">Lanjutkan
+                                Pendaftaran</button>
+                        </form>
+                    </div>
+
+                    <p style="margin-top: 25px; font-size: 0.9rem; color: var(--slate-500);">Sudah punya akun? <a
+                            href="signin.html"
+                            style="color: var(--primary); font-weight: 700; text-decoration: none;">Sign In</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-logo">Puncak Inovasi</div>
+            <p>Digitalisasi Pergerakan Pelajar NU Ngrayun.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

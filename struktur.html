@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Organisasi - Puncak Inovasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="modern-theme">
+    <header class="glass-nav">
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-images">
+                        <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU Logo" class="logo-img">
+                        <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU Logo" class="logo-img">
+                    </div>
+                    <span class="logo-text">Puncak Inovasi</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-item">Tentang</a></li>
+                <li><a href="program.html" class="nav-item">Program</a></li>
+                <li><a href="struktur.html" class="nav-item active">Struktur</a></li>
+                <li><a href="blog.html" class="nav-item">Blog</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="signin.html" class="nav-btn nav-btn-signin">Sign In</a>
+                <a href="signup.html" class="nav-btn nav-btn-signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="subpage-content">
+        <section class="subpage-section">
+            <div class="container reveal">
+                <div class="structure-header">
+                    <span class="section-badge">Kepengurusan PAC</span>
+                    <h1>Struktur Organisasi</h1>
+                    <p style="color: var(--slate-600); margin-top: 15px;">Masa Khidmat 2024 - 2026</p>
+                </div>
+
+                <div class="structure-tabs">
+                    <button class="org-tab-btn active" onclick="switchOrgTab('ipnu')">IPNU (Putra)</button>
+                    <button class="org-tab-btn" onclick="switchOrgTab('ippnu')">IPPNU (Putri)</button>
+                    <button class="org-tab-btn" onclick="switchOrgTab('banom')">Keluarga Banom</button>
+                </div>
+
+                <!-- IPNU SECTION -->
+                <div id="ipnu-section" class="org-section active">
+                    <!-- Pelindung & Pembina -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Pelindung & Pembina</div>
+                        <div class="role-grid">
+                            <div class="member-card">
+                                <span class="member-role">Pelindung</span>
+                                <div class="member-name">MWCNU Ngrayun</div>
+                                <div class="member-org">Katmujianto, S.H. & Misbahul Munir</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Eko Setiawan</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Feri Irawan</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Yudi Herman Saputra</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BPH -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Badan Pengurus Harian</div>
+                        <div class="role-grid">
+                            <div class="member-card" style="grid-column: 1 / -1; max-width: 400px; margin: 0 auto;">
+                                <span class="member-role">Ketua PAC IPNU</span>
+                                <div class="member-name">Hengki Bagus Saputra</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua I</span>
+                                <div class="member-name">Ilham Rohmatullah</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua II</span>
+                                <div class="member-name">Khoirul Wahyu Saputra</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua III</span>
+                                <div class="member-name">Dimas Agus Saputra</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua IV</span>
+                                <div class="member-name">Reno</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Sekretaris</span>
+                                <div class="member-name">Sahrul Efendi</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Bendahara</span>
+                                <div class="member-name">Moga Dwi Santoso</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Departments -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Departemen & Lembaga</div>
+                        <div class="dept-grid">
+                            <div class="dept-card">
+                                <h3 class="dept-title">Departemen Organisasi</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Aditiya Rahmat</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Feri Aditiya</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Satria</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Yudi</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Departemen Kaderisasi</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Habib Maulana</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Alber Pratama</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Marcel Andika Putra</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Reno</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Dimas</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Wahyu Ramadhan</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Departemen Dakwah</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Huda</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Wisnu</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Adit</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Putra</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Arga</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Departemen ORSEBA</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Muhammad Reva Arya</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Alviano Rezky Romadon</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Ilham</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Andre</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Aldi</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card" style="border: 2px dashed var(--primary-light);">
+                                <h3 class="dept-title">LPP (Pers & Penerbitan)</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Direktur</span> Muhammad Riski</li>
+                                    <li class="dept-member"><span class="tag-coord">Sekretaris</span> Ahmad Nur Shohih
+                                    </li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Rasya Aditiya</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Rafael Aditia Parmen</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Dandi</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Iksan</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IPPNU SECTION -->
+                <div id="ippnu-section" class="org-section">
+                    <!-- Pelindung & Pembina -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Pelindung & Pembina</div>
+                        <div class="role-grid">
+                            <div class="member-card">
+                                <span class="member-role">Pelindung</span>
+                                <div class="member-name">MWCNU Ngrayun</div>
+                                <div class="member-org">Pemerintah & Tokoh Masyarakat</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Nanda Saudah</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Riska</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Dewan Pembina</span>
+                                <div class="member-name">Diah Zulfita</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BPH -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Badan Pengurus Harian</div>
+                        <div class="role-grid">
+                            <div class="member-card" style="grid-column: 1 / -1; max-width: 400px; margin: 0 auto;">
+                                <span class="member-role">Ketua PAC IPPNU</span>
+                                <div class="member-name">Siti Shofiyah</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua I</span>
+                                <div class="member-name">Rusmiatin</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua II</span>
+                                <div class="member-name">Nurdiana Safara</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua III</span>
+                                <div class="member-name">Reviana Bella</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua IV</span>
+                                <div class="member-name">Arista Putri</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Wakil Ketua V</span>
+                                <div class="member-name">Nadian Intan Riyani</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Sekretaris I</span>
+                                <div class="member-name">Salwa Ainul Hayati</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Sekretaris II</span>
+                                <div class="member-name">Clariza Putri Oktavia</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Bendahara I</span>
+                                <div class="member-name">Devina Candra Kartika</div>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-role">Bendahara II</span>
+                                <div class="member-name">Yuli Pernawati</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Departments -->
+                    <div class="hierarchy-level">
+                        <div class="level-title">Departemen-Departemen</div>
+                        <div class="dept-grid">
+                            <div class="dept-card">
+                                <h3 class="dept-title">Pengembangan Organisasi</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Rusmiatin</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Alenta Putri Andini</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Dhita Ayu Melia</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Erliana Lestari</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Lathifatuz Zuhro</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Intan Permata</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Kaderisasi</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Nurdiana Safara</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Alvi Khoiriyah</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Vaninda Amelia Putri</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Awalul Fika Nurosidah</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Nur Sholihah</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Eka Aprilia Anindia</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Aura Zahra</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">ORSEBA</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Reviana Bela Claudia
+                                    </li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Muh. Reva Arya</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Eka Zhara Saputri</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Azizah Nur'aini Qhulsum</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Dina Ayu Pertiwi</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Sheli Marsya Aulia</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Dakwah & Sosial</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Arista Putri Pertiwi
+                                    </li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Vanesa Septi Nuraini</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Saskia Ma'rifatus</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Dwi Nailul Rohma</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Mira Sasmita</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Denis Nuraini</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Melinda Ayu</li>
+                                </ul>
+                            </div>
+                            <div class="dept-card">
+                                <h3 class="dept-title">Media & Digitalisasi</h3>
+                                <ul class="dept-members">
+                                    <li class="dept-member"><span class="tag-coord">Koord</span> Nadian Intan Riyani
+                                    </li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Isna Bella Nuraini</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Putri Yovita</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Maya Sofa</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Mandayani Putri Pratama</li>
+                                    <li class="dept-member"><i class="fas fa-circle"></i> Revi Siti Nur</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BANOM SECTION -->
+                <div id="banom-section" class="org-section">
+                    <div class="hierarchy-level">
+                        <div class="level-title">Keluarga Besar Nahdlatul Ulama</div>
+                        <p style="text-align:center; color: var(--slate-500); margin-bottom: 40px; font-style: italic;">
+                            "Bersama keluarga besar NU, kita berjalan satu langkah, satu tujuan."
+                        </p>
+                        <div class="role-grid">
+                            <!-- MWCNU - Bapak -->
+                            <div class="member-card"
+                                style="border: 2px solid var(--primary); grid-column: 1 / -1; max-width: 450px; margin: 0 auto;">
+                                <div style="font-size: 2.5rem; margin-bottom: 10px;">🕌</div>
+                                <span class="member-role">Bapak Kami</span>
+                                <div class="member-name">MWCNU Ngrayun</div>
+                                <div class="member-org">Nahdlatul Ulama — Induk Organisasi</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dept-grid">
+                        <!-- Muslimat NU -->
+                        <div class="dept-card" style="border-left: 4px solid #e74c8b;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/523019_09532324042016_muslimat_nu.jpg" alt="Muslimat NU"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #e74c8b; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Ibu Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">Muslimat NU</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #e74c8b;">Ketua</span> <em style="color:var(--slate-400);">—
+                                        Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Ibu-ibu NU Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- GP Ansor -->
+                        <div class="dept-card" style="border-left: 4px solid #e8a022;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/Ansor PNG.png" alt="GP Ansor"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #e8a022; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Kakak Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">GP Ansor</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #e8a022;">Ketua</span> <em style="color:var(--slate-400);">—
+                                        Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Pemuda NU Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- Banser -->
+                        <div class="dept-card" style="border-left: 4px solid #c0392b;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/Banser merah.png" alt="Banser"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #c0392b; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Kakak Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">Banser</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #c0392b;">Komandan</span> <em
+                                        style="color:var(--slate-400);">— Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Satuan Banser Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- Fatayat -->
+                        <div class="dept-card" style="border-left: 4px solid #27ae60;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/Logo Fatayat NU.png" alt="Fatayat NU"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #27ae60; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Mbak Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">Fatayat NU</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #27ae60;">Ketua</span> <em style="color:var(--slate-400);">—
+                                        Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Pemudi NU Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- Pagar Nusa -->
+                        <div class="dept-card" style="border-left: 4px solid #8e44ad;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/Logo Pagar Nusa (SafefilekU.com).png" alt="Pagar Nusa"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #8e44ad; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Saudara Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">Pagar Nusa</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #8e44ad;">Ketua</span> <em style="color:var(--slate-400);">—
+                                        Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Pencak Silat NU Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- PMII -->
+                        <div class="dept-card" style="border-left: 4px solid #2980b9;">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <img src="Logo/Logo Pmii (SafefilekU.com).png" alt="PMII"
+                                    style="width: 50px; height: 50px; object-fit: contain; border-radius: 10px;"
+                                    onerror="this.style.display='none'">
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: #2980b9; text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Saudara Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">PMII</h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord"
+                                        style="background: #2980b9;">Ketua</span> <em style="color:var(--slate-400);">—
+                                        Data menyusul —</em></li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Mahasiswa NU Ngrayun</li>
+                            </ul>
+                        </div>
+
+                        <!-- IPNU IPPNU -->
+                        <div class="dept-card"
+                            style="border-left: 4px solid var(--primary); background: rgba(5,150,105,0.04);">
+                            <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                                <div style="display: flex; gap: 5px;">
+                                    <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU"
+                                        style="width: 30px; height: 45px; object-fit: contain;"
+                                        onerror="this.style.display='none'">
+                                    <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU"
+                                        style="width: 30px; height: 45px; object-fit: contain;"
+                                        onerror="this.style.display='none'">
+                                </div>
+                                <div>
+                                    <div
+                                        style="font-size: 0.75rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">
+                                        Kami</div>
+                                    <h3 class="dept-title" style="margin: 0; padding: 0; border: none;">IPNU & IPPNU
+                                    </h3>
+                                </div>
+                            </div>
+                            <ul class="dept-members">
+                                <li class="dept-member"><span class="tag-coord">IPNU</span> Hengki Bagus Saputra</li>
+                                <li class="dept-member"><span class="tag-coord">IPPNU</span> Siti Shofiyah</li>
+                                <li class="dept-member"><i class="fas fa-circle"></i> Pelajar NU Ngrayun Bersatu</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Partnership Section -->
+    <section class="partners-section">
+        <div class="container">
+            <span class="section-badge" style="background: rgba(255,255,255,0.1); color: white;">Sinergi
+                Organisasi</span>
+            <h2 style="color: white; margin-bottom: 10px;">Badan Otonom NU</h2>
+            <div class="partners-container">
+                <div class="partners-grid">
+                    <img src="Logo/LOGO-RESMI-IPNU.png" alt="IPNU" class="partner-logo">
+                    <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU" class="partner-logo">
+                    <img src="Logo/ANSOR.png" alt="GP Ansor" class="partner-logo">
+                    <img src="Logo/FATAYAT.png" alt="Fatayat NU" class="partner-logo">
+                    <img src="Logo/MUSLIMAT.png" alt="Muslimat NU" class="partner-logo">
+                    <img src="Logo/Pagar-Nusa.png" alt="Pagar Nusa" class="partner-logo">
+                    <img src="Logo/Banser.png" alt="Banser" class="partner-logo">
+                    <img src="Logo/MDS Rijalul Ansor.png" alt="Rijalul Ansor" class="partner-logo">
+                    <img src="Logo/PERMATA.png" alt="Permata" class="partner-logo">
+                    <img src="Logo/LOGO-RESMI-IPNU.png" alt="IPNU" class="partner-logo">
+                    <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU" class="partner-logo">
+                    <img src="Logo/ANSOR.png" alt="GP Ansor" class="partner-logo">
+                    <img src="Logo/FATAYAT.png" alt="Fatayat NU" class="partner-logo">
+                    <img src="Logo/MUSLIMAT.png" alt="Muslimat NU" class="partner-logo">
+                    <img src="Logo/Pagar-Nusa.png" alt="Pagar Nusa" class="partner-logo">
+                    <img src="Logo/Banser.png" alt="Banser" class="partner-logo">
+                    <img src="Logo/MDS Rijalul Ansor.png" alt="Rijalul Ansor" class="partner-logo">
+                    <img src="Logo/PERMATA.png" alt="Permata" class="partner-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-logo">Puncak Inovasi</div>
+            <p>Digitalisasi Pergerakan Pelajar NU Ngrayun.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Puncak Inovasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="modern-theme">
+    <header class="glass-nav">
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-images">
+                        <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU Logo" class="logo-img">
+                        <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU Logo" class="logo-img">
+                    </div>
+                    <span class="logo-text">Puncak Inovasi</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-item">Tentang</a></li>
+                <li><a href="program.html" class="nav-item">Program</a></li>
+                <li><a href="struktur.html" class="nav-item">Struktur</a></li>
+                <li><a href="blog.html" class="nav-item">Blog</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="signin.html" class="nav-btn nav-btn-signin active">Sign In</a>
+                <a href="signup.html" class="nav-btn nav-btn-signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="subpage-content">
+        <section class="subpage-section">
+            <div class="container reveal">
+                <div class="glass-card"
+                    style="max-width: 450px; margin: 0 auto; padding: 50px; border-radius: 40px; text-align: center;">
+                    <span class="section-badge">Akses Kader</span>
+                    <h1 style="font-size: 2rem; margin-top: 10px;">Sign In</h1>
+                    <p style="color: var(--slate-600); margin-bottom: 30px;">Masuk ke akun Puncak Inovasi Anda.</p>
+
+                    <div class="auth-tabs">
+                        <button type="button" class="auth-tab-btn active" onclick="switchAuthMode('email')">Email /
+                            NIA</button>
+                        <button type="button" class="auth-tab-btn" onclick="switchAuthMode('whatsapp')">WhatsApp
+                            OTP</button>
+                        <button type="button" class="auth-tab-btn" onclick="switchAuthMode('social')">Lainnya</button>
+                    </div>
+
+                    <div id="email-section" class="auth-form-section active">
+                        <form style="text-align: left; display: flex; flex-direction: column; gap: 20px;">
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Email
+                                    / NIA</label>
+                                <input type="text" placeholder="Masukkan Email atau NIA"
+                                    style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Password</label>
+                                <input type="password" placeholder="••••••••"
+                                    style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                            </div>
+                            <button type="submit" class="nav-btn nav-btn-signup"
+                                style="width: 100%; padding: 14px; border: none; cursor: pointer; font-size: 1rem;">Masuk
+                                Sekarang</button>
+                        </form>
+                    </div>
+
+                    <div id="whatsapp-section" class="auth-form-section">
+                        <form style="text-align: left; display: flex; flex-direction: column; gap: 20px;">
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Nomor
+                                    WhatsApp</label>
+                                <div class="otp-container">
+                                    <input type="tel" placeholder="0812xxxx"
+                                        style="flex: 1; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                                    <button type="button" class="otp-btn" id="send-otp">Kirim OTP</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.9rem;">Kode
+                                    OTP</label>
+                                <input type="text" placeholder="Masukkan 6 Digit Kode"
+                                    style="width: 100%; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--slate-200); background: #f8fafc;">
+                            </div>
+                            <button type="submit" class="nav-btn nav-btn-signup"
+                                style="width: 100%; padding: 14px; border: none; cursor: pointer; font-size: 1rem;">Verifikasi
+                                & Masuk</button>
+                        </form>
+                    </div>
+
+                    <div id="social-section" class="auth-form-section">
+                        <div class="messaging-group" style="margin-bottom: 25px;">
+                            <a href="#" class="msg-btn wa"><i class="fab fa-whatsapp"></i> Masuk via WhatsApp</a>
+                            <a href="#" class="msg-btn tg"><i class="fab fa-telegram"></i> Masuk via Telegram</a>
+                        </div>
+
+                        <div class="social-login-separator">Atau Media Sosial</div>
+
+                        <div class="social-grid">
+                            <a href="#" class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn ig"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn x"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" class="social-btn gh"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-btn li"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+
+                        <button class="passkey-btn"><i class="fas fa-fingerprint"></i> Masuk dengan Passkey</button>
+                    </div>
+
+                    <p style="margin-top: 25px; font-size: 0.9rem; color: var(--slate-500);">Belum punya akun? <a
+                            href="signup.html"
+                            style="color: var(--primary); font-weight: 700; text-decoration: none;">Daftar Sekarang</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-logo">Puncak Inovasi</div>
+            <p>Digitalisasi Pergerakan Pelajar NU Ngrayun.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

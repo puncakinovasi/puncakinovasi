@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Puncak Inovasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="modern-theme">
+    <header class="glass-nav">
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-images">
+                        <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU Logo" class="logo-img">
+                        <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU Logo" class="logo-img">
+                    </div>
+                    <span class="logo-text">Puncak Inovasi</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item active">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-item">Tentang</a></li>
+                <li><a href="program.html" class="nav-item">Program</a></li>
+                <li><a href="struktur.html" class="nav-item">Struktur</a></li>
+                <li><a href="blog.html" class="nav-item">Blog</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="signin.html" class="nav-btn nav-btn-signin">Sign In</a>
+                <a href="signup.html" class="nav-btn nav-btn-signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <div class="dashboard-header">
+            <div class="dashboard-hero">
+                <div class="dashboard-title">
+                    <span class="section-badge"
+                        style="background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2);">Pusat
+                        Inovasi Pelajar</span>
+                    <h1>Ngrayun</h1>
+                    <div class="period-pill" id="periodDropdown">
+                        <span>Masa Khidmat 2024-2026</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item active">2024 - 2026</a>
+                            <a href="#" class="dropdown-item">2022 - 2024</a>
+                            <a href="#" class="dropdown-item">2020 - 2022</a>
+                        </div>
+                    </div>
+                    <div class="milestones">
+                        <div class="milestone-item">
+                            <div class="milestone-icon"><i class="fas fa-rocket"></i></div>
+                        </div>
+                        <div class="milestone-item">
+                            <div class="milestone-icon"><i class="fas fa-lightbulb"></i></div>
+                        </div>
+                        <span style="opacity: 0.9; font-size: 0.9rem;">2 Pencapaian Inovatif</span>
+                    </div>
+                </div>
+
+                <div class="progress-circle-container">
+                    <svg class="progress-circle-svg" viewBox="0 0 160 160">
+                        <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                        <circle class="circle-progress" cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <div class="circle-text">
+                        <span class="percent">85%</span>
+                        <span class="label">Berdaya</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-container">
+            <div class="category-grid">
+                <!-- 1. Hero / Sambutan -->
+                <a href="sambutan.html" class="category-card" style="--accent: #059669;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-id-card cat-icon" style="color: #059669;"></i>
+                    </div>
+                    <h3>Sambutan</h3>
+                    <span class="stats">Identitas Utama</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #059669; width: 100%;"></div>
+                    </div>
+                </a>
+
+                <!-- 2. Berita & Pengumuman -->
+                <a href="berita.html" class="category-card" style="--accent: #3b82f6;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-bullhorn cat-icon" style="color: #3b82f6;"></i>
+                    </div>
+                    <h3>Berita</h3>
+                    <span class="stats">Update Terkini</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #3b82f6; width: 80%;"></div>
+                    </div>
+                </a>
+
+                <!-- 3. Agenda Kegiatan -->
+                <a href="agenda.html" class="category-card" style="--accent: #ef4444;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-calendar-alt cat-icon" style="color: #ef4444;"></i>
+                    </div>
+                    <h3>Agenda</h3>
+                    <span class="stats">Jadwal Acara</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #ef4444; width: 60%;"></div>
+                    </div>
+                </a>
+
+                <!-- 4. Pengurus PAC -->
+                <a href="pengurus.html" class="category-card" style="--accent: #0f172a;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-users cat-icon" style="color: #0f172a;"></i>
+                    </div>
+                    <h3>Pengurus</h3>
+                    <span class="stats">Struktur Aktif</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #0f172a; width: 100%;"></div>
+                    </div>
+                </a>
+
+                <!-- 5. Profil & Sejarah -->
+                <a href="profil.html" class="category-card" style="--accent: #8b5cf6;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-history cat-icon" style="color: #8b5cf6;"></i>
+                    </div>
+                    <h3>Profil</h3>
+                    <span class="stats">Visi & Misi</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #8b5cf6; width: 90%;"></div>
+                    </div>
+                </a>
+
+                <!-- 6. Ranting & Komisariat -->
+                <a href="ranting.html" class="category-card" style="--accent: #10b981;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-map-marked-alt cat-icon" style="color: #10b981;"></i>
+                    </div>
+                    <h3>Ranting</h3>
+                    <span class="stats">Peta Anggota</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #10b981; width: 70%;"></div>
+                    </div>
+                </a>
+
+                <!-- 7. Pendaftaran Online -->
+                <a href="daftar.html" class="category-card" style="--accent: #f59e0b;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-user-plus cat-icon" style="color: #f59e0b;"></i>
+                    </div>
+                    <h3>Daftar</h3>
+                    <span class="stats">Gabung Anggota</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #f59e0b; width: 50%;"></div>
+                    </div>
+                </a>
+
+                <!-- 8. Galeri Foto -->
+                <a href="galeri.html" class="category-card" style="--accent: #ec4899;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-camera cat-icon" style="color: #ec4899;"></i>
+                    </div>
+                    <h3>Galeri</h3>
+                    <span class="stats">Dokumentasi</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #ec4899; width: 85%;"></div>
+                    </div>
+                </a>
+
+                <!-- 9. Hubungi Kami -->
+                <a href="kontak.html" class="category-card" style="--accent: #25d366;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fab fa-whatsapp cat-icon" style="color: #25d366;"></i>
+                    </div>
+                    <h3>Kontak</h3>
+                    <span class="stats">Media Sosial</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #25d366; width: 100%;"></div>
+                    </div>
+                </a>
+
+                <!-- 10. Unduh Dokumen -->
+                <a href="unduh.html" class="category-card" style="--accent: #64748b;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-file-download cat-icon" style="color: #64748b;"></i>
+                    </div>
+                    <h3>Unduh</h3>
+                    <span class="stats">Arsip & Materi</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #64748b; width: 40%;"></div>
+                    </div>
+                </a>
+
+                <!-- 11. Testimoni -->
+                <a href="testimoni.html" class="category-card" style="--accent: #f43f5e;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-quote-left cat-icon" style="color: #f43f5e;"></i>
+                    </div>
+                    <h3>Testimoni</h3>
+                    <span class="stats">Suara Kader</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #f43f5e; width: 30%;"></div>
+                    </div>
+                </a>
+
+                <!-- 12. Program Gerakan -->
+                <a href="program.html" class="category-card" style="--accent: #059669;">
+                    <div class="cat-icon-wrapper">
+                        <i class="fas fa-rocket cat-icon" style="color: #059669;"></i>
+                    </div>
+                    <h3>Program</h3>
+                    <span class="stats">Pilar Gerakan</span>
+                    <div class="cat-progress-bar">
+                        <div class="cat-progress-fill" style="background: #059669; width: 95%;"></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Partnership Section -->
+        <section class="partners-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Sinergi Organisasi</span>
+                    <h2 style="color: white;">Berdaya Bersama</h2>
+                </div>
+            </div>
+            <div class="partners-container">
+                <div class="partners-grid">
+                    <!-- Original Set -->
+                    <img src="Logo/NU.png" alt="NU" class="partner-logo">
+                    <img src="Logo/Ansor PNG.png" alt="Ansor" class="partner-logo">
+                    <img src="Logo/Logo Fatayat NU.png" alt="Fatayat" class="partner-logo">
+                    <img src="Logo/523019_09532324042016_muslimat_nu.jpg" alt="Muslimat" class="partner-logo">
+                    <img src="Logo/Banser merah.png" alt="Banser" class="partner-logo">
+                    <img src="Logo/Logo Pagar Nusa (SafefilekU.com).png" alt="Pagar Nusa" class="partner-logo">
+                    <img src="Logo/Logo Pmii (SafefilekU.com).png" alt="PMII" class="partner-logo">
+                    <!-- Duplicated Set for seamless loop -->
+                    <img src="Logo/NU.png" alt="NU" class="partner-logo">
+                    <img src="Logo/Ansor PNG.png" alt="Ansor" class="partner-logo">
+                    <img src="Logo/Logo Fatayat NU.png" alt="Fatayat" class="partner-logo">
+                    <img src="Logo/523019_09532324042016_muslimat_nu.jpg" alt="Muslimat" class="partner-logo">
+                    <img src="Logo/Banser merah.png" alt="Banser" class="partner-logo">
+                    <img src="Logo/Logo Pagar Nusa (SafefilekU.com).png" alt="Pagar Nusa" class="partner-logo">
+                    <img src="Logo/Logo Pmii (SafefilekU.com).png" alt="PMII" class="partner-logo">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="logo" style="justify-content: center; margin-bottom: 1.5rem;">
+                <div class="logo-images">
+                    <img src="Logo/LOGO IPNU RESMI KONGRES 2018.png" alt="IPNU Logo" class="logo-img"
+                        style="height: 40px; filter: brightness(0) invert(1);">
+                    <img src="Logo/LOGO-RESMI-IPPNU.png" alt="IPPNU Logo" class="logo-img"
+                        style="height: 40px; filter: brightness(0) invert(1);">
+                </div>
+            </div>
+            <div class="footer-logo" style="font-size: 1.5rem; margin-bottom: 1rem;">Puncak Inovasi</div>
+            <p>&copy; 2026 PAC IPNU IPPNU Ngrayun. <br>Media Center PAC Ngrayun.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/pac_ipnu_ippnu_ngrayun/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
